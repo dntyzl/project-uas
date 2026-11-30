@@ -1,0 +1,6 @@
+name,brand,price,description,image,quantity_unit
+kabel PV SOLAR panel,Multi Kabel,5012,Kabel tembaga murni berlapis timah PVC dan insulasi XLPE,assets/images/component_support/Kabel PV Panel Solar.jpg,meter
+MC4 Konektor Kabel Panel,losstric,7700,MC4 Konektor Kabel Solar Panel 30A/100V d    engan IP67,assets/images/component_support/Konektor Kabel DC.jpg,pasang
+MCB 1P 20A,Schneider,54094,MCB 1 Channel dengan batas arus 20A dan sudah mengantongi izin SNI 8528-1:2018,assets/images/component_support/MCB.jpg,meter
+Fuse DC 1000V,Tomzn,8000,Fuse DC 1000V dengan pilihan rating arus 2A/10A/15A/20A/25A/30A/32A,assets/images/component_support/Sekering_Fuse.jpg,pasang
+Box Panel,Lighting Zone,63500,Box panel instalasi listrik dengan ukuran berbagai ukuran sesuai dengan kebutuhan yang diinginkan.,assets/images/component_support/Box Panel.jpg,pasang

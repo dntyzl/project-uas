@@ -1,0 +1,89 @@
+.stApp {
+    background-color: #0000;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: var(--text-color, #172b3a);
+}
+
+.stButton > button {
+    background-color: #16834a;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 24px;
+}
+
+.stButton > button:hover {
+    background-color: #116b3b;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar-brand {
+    color: #16834a;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.navbar-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    text-align: right;
+    padding-top: 10px;
+}
+
+/* CONFIGURATION PAGE */
+
+div[data-testid="stMetric"] {
+    background-color: var(--secondary-background-color, #ffffff);
+    color: var(--text-color, #172b3a);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+div[data-testid="stMetric"] [data-testid="stMetricLabel"],
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: var(--text-color, #172b3a) !important;
+}
+
+.stAlert {
+    border-radius: 10px;
+}
+
+/* =================================================== */
+/* FEATURE OVERVIEW CARDS (APP.PY) HOVER EFFECT        */
+/* =================================================== */
+
+div[data-testid="stColumn"] div[data-testid="stVerticalBlockBorderWrapper"],
+div[data-testid="column"] div[data-testid="stVerticalBlockBorderWrapper"],
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    border-radius: 12px;
+}
+
+div[data-testid="stColumn"]:hover div[data-testid="stVerticalBlockBorderWrapper"],
+div[data-testid="column"]:hover div[data-testid="stVerticalBlockBorderWrapper"],
+div[data-testid="stColumn"] div[data-testid="stVerticalBlockBorderWrapper"]:hover,
+div[data-testid="column"] div[data-testid="stVerticalBlockBorderWrapper"]:hover,
+div[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    transform: translateY(-6px);
+    border-color: #16834a !important;
+    box-shadow: 0 12px 24px rgba(22, 131, 74, 0.16), 0 4px 10px rgba(0, 0, 0, 0.05);
+    background-color: #fafffc;
+    cursor: pointer;
+}
+
+div[data-testid="stColumn"]:hover h3,
+div[data-testid="column"]:hover h3,
+div[data-testid="stVerticalBlockBorderWrapper"]:hover h3 {
+    color: #16834a !important;
+    transition: color 0.25s ease;
+}

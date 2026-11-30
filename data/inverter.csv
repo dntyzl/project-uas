@@ -1,0 +1,14 @@
+# ==============================================================================
+# TEMPLATE INVERTER
+# Masukkan path gambar lokal (contoh: assets/images/inverter/nama_gambar.png)
+# atau URL gambar pada kolom 'image'.
+# ==============================================================================
+name,brand,capacity,price,description,image
+
+GoodWe GW3000-DNS-30,GoodWe,3000,10700000,On-Grid | 1 Fasa 230V | Cocok rumah daya 3500 VA | Kelebihan: ringan 5.8 kg dan ukuran kecil | dual MPPT | IP65 | operasi senyap,assets/images/inverter/GoodWe GW3000-DNS-30.png
+GoodWe GW5000-DNS-30,GoodWe,5000,12350000,On-Grid | 1 Fasa 230V | Cocok rumah daya 4400-5500 VA | monitoring via aplikasi | dual MPPT | IP65 | cocok untuk atap dengan beberapa string panel,assets/images/inverter/GoodWe GW5000-DNS-30.png
+Sungrow SG3K-D,Sungrow,3000,11500000,On-Grid | 1 Fasa 230V | Cocok rumah daya 3500 VA | Kelebihan: efisiensi tinggi 98.2% | dual MPPT |Wi-Fi bawaan | proteksi lengkap,assets/images/inverter/Sungrow SG3K-D.png
+Sungrow SG5K-D,Sungrow,5000,12500000,On-Grid | 1 Fasa 230V | Cocok rumah daya 5500 VA | Kelebihan: efisiensi tinggi 98.2% | dual MPPT | Wi-Fi bawaan | monitoring iSolarCloud,assets/images/inverter/Sungrow SG5K-D.png
+Solis S6-GR1P3K-S,Solis,3000,8000000,On-Grid | 1 Fasa 230V | Cocok rumah daya 3500 VA | desain ringkas | monitoring via aplikasi,assets/images/inverter/Solis S6-GR1P3K-S.png
+Solis S6-EH1P5K-L-PRO,Solis,5000,21000000,Hybrid | 1 Fasa 230V | Cocok rumah daya 5500 VA | Kelebihan: siap baterai | backup otomatis saat PLN padam | kuat menahan beban awal motor (overload 200% 10 detik) | bisa disambung generator,assets/images/inverter/Solis S6-EH1P5K-L-PRO.png
+Victron MultiPlus-II 12/3000/120-32 230V,Victron Energy,3000,28850000,Off-Grid | 1 Fasa 230V | Baterai 12V | Cocok rumah daya 2200-3500 VA | Kelebihan: backup listrik saat PLN padam | PowerAssist menambah daya saat beban puncak,assets/images/inverter/Victron MultiPlus-II.png
