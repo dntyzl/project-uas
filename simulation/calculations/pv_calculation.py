@@ -1,4 +1,3 @@
-
 def calculate_pv_production(
     pv_capacity,
     peak_sun_hours=4.5,

@@ -1,4 +1,3 @@
-
 def calculate_financials(
     total_cost,
     annual_kwh,
